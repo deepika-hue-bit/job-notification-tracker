@@ -1,0 +1,61 @@
+/*!**********************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./app/proof/Proof.module.css ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************/
+.Proof_proof__sIYa2 {
+  padding: var(--space-8) var(--space-5);
+  max-width: 720px;
+}
+
+.Proof_title__ewyfb {
+  margin: 0 0 var(--space-1);
+  font-family: var(--font-serif);
+  font-size: var(--text-4xl);
+  font-weight: 500;
+}
+
+.Proof_sub__b0__N {
+  margin: 0 0 var(--space-5);
+  font-size: var(--text-base);
+  line-height: 1.6;
+  color: var(--color-text);
+  opacity: 0.7;
+}
+
+.Proof_shell__UlGrp {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+}
+
+.Proof_item__ucy2D {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.Proof_checkbox__HGxdB {
+  width: 18px;
+  height: 18px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  flex-shrink: 0;
+}
+
+.Proof_label__qZjqw {
+  font-size: var(--text-sm);
+  min-width: 100px;
+}
+
+.Proof_placeholder__JKkEX {
+  flex: 1 1;
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--color-text);
+  opacity: 0.5;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
