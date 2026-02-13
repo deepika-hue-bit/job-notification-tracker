@@ -1,0 +1,98 @@
+/*!**************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./app/jt/07-test/Test.module.css ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************/
+.Test_page__slqym {
+  padding: var(--space-8) var(--space-5);
+  max-width: 720px;
+}
+
+.Test_title__DX1Gq {
+  margin: 0 0 var(--space-1);
+  font-family: var(--font-serif);
+  font-size: var(--text-4xl);
+  font-weight: 500;
+}
+
+.Test_sub__Brr8g {
+  margin: 0 0 var(--space-5);
+  font-size: var(--text-base);
+  line-height: 1.6;
+  color: var(--color-text);
+  opacity: 0.7;
+}
+
+.Test_summary__cf0xQ {
+  margin-bottom: var(--space-5);
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.Test_count__YzpF9 {
+  font-size: var(--text-lg);
+  font-weight: 500;
+}
+
+.Test_warning__1nme9 {
+  margin: var(--space-2) 0 0;
+  font-size: var(--text-sm);
+  opacity: 0.8;
+}
+
+.Test_resetBtn__B1cYo {
+  margin-bottom: var(--space-5);
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-text);
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: border-color var(--transition);
+}
+
+.Test_resetBtn__B1cYo:hover {
+  border-color: var(--color-accent);
+}
+
+.Test_list__eD2r2 {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.Test_item___f_gC {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.Test_item___f_gC:last-child {
+  border-bottom: none;
+}
+
+.Test_label__1DJrr {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex: 1 1;
+  cursor: pointer;
+}
+
+.Test_checkbox__geuli {
+  margin: 0;
+}
+
+.Test_tooltip__g5CTC {
+  font-size: var(--text-xs);
+  opacity: 0.6;
+  cursor: help;
+}
+
+.Test_tooltip__g5CTC:hover {
+  opacity: 1;
+}
+
