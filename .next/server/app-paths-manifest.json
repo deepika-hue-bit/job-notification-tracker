@@ -1,7 +1,9 @@
 {
-  "/page": "app/page.js",
-  "/jt/proof/page": "app/jt/proof/page.js",
-  "/jt/08-ship/page": "app/jt/08-ship/page.js",
+  "/saved/page": "app/saved/page.js",
+  "/proof/page": "app/proof/page.js",
   "/jt/07-test/page": "app/jt/07-test/page.js",
-  "/proof/page": "app/proof/page.js"
+  "/digest/page": "app/digest/page.js",
+  "/jt/08-ship/page": "app/jt/08-ship/page.js",
+  "/settings/page": "app/settings/page.js",
+  "/jt/proof/page": "app/jt/proof/page.js"
 }

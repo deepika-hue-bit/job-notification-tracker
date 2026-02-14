@@ -12,17 +12,41 @@
       "static/css/app/layout.css",
       "static/chunks/app/layout.js"
     ],
-    "/proof/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/css/app/proof/page.css",
-      "static/chunks/app/proof/page.js"
-    ],
     "/jt/proof/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
       "static/css/app/jt/proof/page.css",
       "static/chunks/app/jt/proof/page.js"
+    ],
+    "/digest/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/digest/page.css",
+      "static/chunks/app/digest/page.js"
+    ],
+    "/dashboard/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/dashboard/page.css",
+      "static/chunks/app/dashboard/page.js"
+    ],
+    "/saved/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/saved/page.css",
+      "static/chunks/app/saved/page.js"
+    ],
+    "/settings/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/settings/page.css",
+      "static/chunks/app/settings/page.js"
+    ],
+    "/proof/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/proof/page.css",
+      "static/chunks/app/proof/page.js"
     ],
     "/jt/07-test/page": [
       "static/chunks/webpack.js",
